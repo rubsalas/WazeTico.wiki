@@ -22,10 +22,10 @@ A continuación se procede a dar una explicación detallada de las funciones imp
 Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
 * Restricciones:
- * Los elementos ini y fin deben ser elementos del grafo mixto.
- * Deben siempre indicarse un valor numérico para los elementos ini y fin.
- * Siempre debe proveerse a la función todos los parámetros de entrada.
- * El grafo debe ser compuesto por listas de listas.
+    * Los elementos ini y fin deben ser elementos del grafo mixto.
+    * Deben siempre indicarse un valor numérico para los elementos ini y fin.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+    * El grafo debe ser compuesto por listas de listas.
 
 * Lógica de ejecución:
 
