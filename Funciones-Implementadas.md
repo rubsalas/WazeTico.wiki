@@ -13,8 +13,10 @@ A continuación se procede a dar una explicación detallada de las funciones imp
     * ini: identificador de ciudad de origen
     * fin: identificador de ciudad de destino
     * grafo: grafo mixto que contiene a ambos puntos seleccionados.
-* Salida: lista de rutas acompañados de sus pesos por ciudad desde el nodo padre y peso total por ruta. Ej: 
+* Salida: lista de rutas acompañados de su peso total por ruta. Ej: 
 
 `> (buscaCaminos 31 32 grafo)`
 
 `'(((31 32) 2) ((31 13 14 72 32) 14) ((31 11 41 71 32) 17))`
+
+Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
