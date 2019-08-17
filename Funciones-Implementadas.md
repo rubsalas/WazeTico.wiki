@@ -20,3 +20,24 @@ A continuación se procede a dar una explicación detallada de las funciones imp
 `'(((31 32) 2) ((31 13 14 72 32) 14) ((31 11 41 71 32) 17))`
 
 Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
+
+* Restricciones:
+ * Los elementos ini y fin deben ser elementos del grafo mixto.
+ * Deben siempre indicarse un valor numérico para los elementos ini y fin.
+ * Siempre debe proveerse a la función todos los parámetros de entrada.
+ * El grafo debe ser compuesto por listas de listas.
+
+* Lógica de ejecución:
+
+1. El algoritmo utiliza una función recursiva llamada _buscaCaminosAux2_, esta se encarga de analizar un conjunto de rutas provisionales siguiendo los siguientes pasos:
+1.1 Genera un conjunto de caminos provisionales, cuyo primer elemento es una lista que contiene a ini.
+1.2 Condición base: Ya no hay más rutas provisionales?
+1.3 Es el ultimo elemento de esta primer ruta del conjunto de rutas provisionales igual a 'fin'?
+ 1.3.1 Si es así -> recorra la función elimiando esta ruta provisional y agréguela a la lista definitiva de rutas que llegan al final (total)
+ 1.3.2. Tome la última ruta de las rutas provisionales y extiéndala (si ya los nodos no tienen nodos adyacentes, entonces la función _extender3_ retorna una lista vacía).
+
+2. Una vez obtenidas todas las rutas que llegan desde el nodo inicial al nodo final en el grafo mixto, ejecuto la función _distanciasTotalesRutas_ y recursivamente voy sumando las distancias de nodo padre a nodo hijo hasta que llego al nodo final, para tener el total de distancia de la ruta, y de esta manera para cada ruta.
+
+3. Por medio de la función _buscaCaminosAux_ utilizo las salidas de ambas funciones descritas previamente para generar una lista definitiva compuesta nodos de la forma ((ruta) #peso total de ruta).
+
+4. Una vez que genero la lista definitiva, utilizo la función _ordenarRutas_ para generar una nueva lista, creada a partir de la lista definitiva pero cuyas rutas se van agregando de manera creciente según el peso total de la ruta, así el primer elemento de la lista es la ruta con más corta y el último la ruta más larga.
