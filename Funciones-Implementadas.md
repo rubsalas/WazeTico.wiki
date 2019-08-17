@@ -10,9 +10,9 @@ A continuación se procede a dar una explicación detallada de las funciones imp
 ## 1) buscaCaminos
 * Propósito: Calcula todas las posibles rutas entre dos puntos del grafo mixto.
 * Parámetros de entrada: 
-  ** ini: identificador de ciudad de origen
-  ** fin: identificador de ciudad de destino
-  ** grafo: grafo mixto que contiene a ambos puntos seleccionados.
+** ini: identificador de ciudad de origen
+** fin: identificador de ciudad de destino
+** grafo: grafo mixto que contiene a ambos puntos seleccionados.
 * Salida: lista de rutas acompañados de sus pesos por ciudad desde el nodo padre y peso total por ruta. Ej: 
 
 > (buscaCaminos 61 62 grafo)
