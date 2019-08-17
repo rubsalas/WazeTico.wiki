@@ -31,15 +31,15 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
 1. El algoritmo utiliza una función recursiva llamada _buscaCaminosAux2_, esta se encarga de analizar un conjunto de rutas provisionales siguiendo los siguientes pasos:
 
-    1.1. Genera un conjunto de caminos provisionales, cuyo primer elemento es una lista que contiene a ini.
+   1.1. Genera un conjunto de caminos provisionales, cuyo primer elemento es una lista que contiene a ini.
 
    1.2. Condición base: Ya no hay más rutas provisionales?
 
    1.3. Es el ultimo elemento de esta primer ruta del conjunto de rutas provisionales igual a 'fin'?
  
-       1.3.1. Si es así -> recorra la función elimiando esta ruta provisional y agréguela a la lista definitiva de rutas que llegan al final (total)
+      1.3.1. Si es así -> recorra la función elimiando esta ruta provisional y agréguela a la lista definitiva de rutas que llegan al final (total).
  
-       1.3.2. Tome la última ruta de las rutas provisionales y extiéndala (si ya los nodos no tienen nodos adyacentes, entonces la función _extender3_ retorna una lista vacía).
+      1.3.2. Tome la última ruta de las rutas provisionales y extiéndala (si ya los nodos no tienen nodos adyacentes, entonces la función _extender3_ retorna una lista vacía).
 
 2. Una vez obtenidas todas las rutas que llegan desde el nodo inicial al nodo final en el grafo mixto, ejecuto la función _distanciasTotalesRutas_ y recursivamente voy sumando las distancias de nodo padre a nodo hijo hasta que llego al nodo final, para tener el total de distancia de la ruta, y de esta manera para cada ruta.
 
