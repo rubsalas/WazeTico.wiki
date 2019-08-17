@@ -16,6 +16,7 @@ A continuación se procede a dar una explicación detallada de las funciones imp
 * Salida: lista de rutas acompañados de sus pesos por ciudad desde el nodo padre y peso total por ruta. Ej: 
 
 `> (buscaCaminos 61 62 grafo)
+
 '(((61 21 12 11 31 32 72 62) 27)
   ((61 21 12 11 31 13 14 72 62) 31)
   ((61 21 12 11 41 71 32 72 62) 38)
