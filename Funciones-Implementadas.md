@@ -27,7 +27,7 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
     * Siempre debe proveerse a la función todos los parámetros de entrada.
     * El grafo debe ser compuesto por listas de listas.
 
-* Lógica de ejecución:
+* **Lógica de ejecución**:
 
 1. El algoritmo utiliza una función recursiva llamada _**buscaCaminosAux2**_, esta se encarga de analizar un conjunto de rutas provisionales siguiendo los siguientes pasos:
 
