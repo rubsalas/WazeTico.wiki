@@ -1,2 +1,2 @@
-##**Descripción de las funciones implementadas**
+##Descripción de las funciones implementadas
 
