@@ -5,7 +5,7 @@ A continuación se procede a dar una explicación detallada de las funciones imp
 * **Parámetros de entrada**: lo que se le ingresa a la función (input)
 * **Valor de retorno (salida)**: lo que retorna la función (output)
 * **Restricciones**: Los casos que la función no debe analizar para evitar errores.
-* **Lógica de ejecución**: Paso a paso de cómo logra la función su cometido.
+* **Lógica de ejecución**: Descripción de algoritmos desarrollados. Paso a paso de cómo logra la función su cometido.
 
 ## 1) **buscaCaminos**
 * **Propósito**: Calcula todas las posibles rutas entre dos puntos del grafo mixto.
