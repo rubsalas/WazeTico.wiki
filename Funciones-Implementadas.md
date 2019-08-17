@@ -1,6 +1,6 @@
-## **Descripción de las funciones implementadas**
+# **Descripción de las funciones implementadas**
 
-# A continuación se procede a dar una explicación detallada de las funciones implementadas en el programa WazeTico. Para cada función se detallará:
+A continuación se procede a dar una explicación detallada de las funciones implementadas en el programa WazeTico. Para cada función se detallará:
 * Propósito: Nombre y funcionalidad principal
 * Parámetros de entrada: lo que se le ingresa a la función (input)
 * Parámetro(s) de salida: lo que retorna la función (output)
