@@ -1,4 +1,4 @@
-# _Descripción de las funciones implementadas_
+__# _Descripción de las funciones implementadas_
 
 A continuación se procede a dar una explicación detallada de las funciones implementadas en el programa WazeTico. Para cada función se detallará:
 * Propósito: Nombre y funcionalidad principal
