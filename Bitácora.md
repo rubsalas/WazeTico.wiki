@@ -53,5 +53,6 @@ Sobre la documentación:
 - Reajusté funciones vecinos y extender para que reconocieran la posibilidad de correr en ciudades sin vecinos.
 
 Domingo 18
-12 am - 1:30 am:
+12 am - 2:00 am:
 - Creé función agregarCamino
+- Un poco de documentación interna para las funciones creadas.
