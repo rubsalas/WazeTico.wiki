@@ -30,3 +30,28 @@ Viernes 16/08/2019
 
 Sábado 17/08/2019
 12:00 am - 1:30 am: documentación técnica. Descripción de funciones implementadas.
+
+7:00 - 7:45: Documentación técnica. Descripción de las estructuas de datos implementadas.
+
+7:45 pm - 8:30 pm: [REUNIÓN CON EL PROFESOR]
+- Aclaramos dudas respecto a documentación y la progra.
+Sobre la progra:
+- El grafo debe construirse por el usuario (grafo dinámico)
+
+Sobre la documentación:
+- Para la descripción de las funciones implementadas de deben documentar todas las funciones (considerando, entradas, salidas, restricciones y propósito)
+
+- Para la descripción de estructuras utilizadas debemos incluir los prototipos de estructuras antes de la versión final.
+
+8:30 pm - 9 pm [REUNIÓN GRUPAL]
+- Consideramos retirar el curso :P.
+- Decidimos agarrar el toro por los cuernos.
+- Redistribuímos responsabilidades.
+
+9 pm - 12 am:
+- Creé función agregarCiudad
+- Reajusté funciones vecinos y extender para que reconocieran la posibilidad de correr en ciudades sin vecinos.
+
+Domingo 18
+12 am - 1:30 am:
+- Creé función agregarCamino
