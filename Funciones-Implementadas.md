@@ -86,3 +86,7 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 3. Utilizo la funcion _**menorLista**_ para determinar la posición de la ruta con el menor peso (comparando los pesos totales de las rutas de manera recursiva).
 
 3. Por medio de la función _**buscaCaminoCortoAux2**_ utilizo las salidas de _**menorLista**_ y _**buscaCaminos3**_ previamente discutidas para generar una lista definitiva compuesta la ruta más corta y su peso total respectivo: ((ruta) #peso total de ruta).
+
+
+
+Descripción para las demás funciones (Propósito, entradas/salidas, restricciones).
