@@ -7,12 +7,12 @@ Se implementó un grafo mixto (compuesto por enlaces dirigidos y mutuamente diri
 
 De manera que el un nodo tiene un identificador, así como un conjunto de nodos vecinos hacia los que puede o no avanzar. La estructura tiene la siguiente composición:
 
-'( ( #Ciudad (#Ciudad vecina #Distancia) )
-'  ( #Ciudad (#Ciudad vecina #Distancia) )
-'  .
-'  .
-'  .
-'  ( #Ciudad (#Ciudad vecina #Distancia) ))
+`( ( #Ciudad (#Ciudad vecina #Distancia) )`
+`  ( #Ciudad (#Ciudad vecina #Distancia) )
+`  .
+`  .
+`  .
+`  ( #Ciudad (#Ciudad vecina #Distancia) ))
 
 - lista de rutas con peso
 - lista de rutas sin peso
