@@ -15,6 +15,7 @@ De manera que el un nodo tiene un identificador, así como un conjunto de nodos 
 .<br/>
 .<br/>
 ( #Ciudad3 (#Ciudad1 vecina #Distancia) ) )<br/>  
+
 ---
 
 Esta es la estructura utilizada tanto para el manejo lógico como la interfaz gráfica. Para la dirección de un camino se toma al primer elemento del nodo, como la ciudad de partida y las ciudades en su lista de ciudades conexas como las ciudades de partida. De manera que otra manera de interpretar el grafo descrito previamente sería:
