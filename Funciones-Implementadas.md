@@ -313,18 +313,43 @@ Ej:
     * La rutaAux debe ser nula como parámetro de entrada.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
 
-13) **buscaCaminos**
-* **Propósito**: Revierte los elementos de un conjunto de rutas.
+13) **buscaCaminosP**
+* **Propósito**: buscar todas las rutas de un punto a otro para el grafo de prueba gg.
 * **Parámetros de entrada**:
-    * rutaAux: lista en el que se guardara las rutas invertidas.
-    * ruta: rutas a invertir.
+    * ini: ID de ciudad de origen.
+    * fin: ID de ciudad de destino.
+    * grafo: grafo mixto con ciudades y conexiones.
 * **Salida**: rutas invertidas.
 
 Ej:
 
-`> (reverseTotal '() '((51 12 21) (32 34 23)))`<br/>
-`'((23 34 32) (21 12 51))`
+`> (buscaCaminosP 'i 'a gg)`<br/>
+`'((i b d a) (i b c a) (i a))`
 
 * **Restricciones**:
-    * La rutaAux debe ser nula como parámetro de entrada.
+    * ini y fin deben ser los identificadores de las ciudades de origen y destino deseados respectivamente.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+14) **buscaCaminos2**
+* **Propósito**: Retorna las rutas de un punto a otro sin peso.
+* **Parámetros de entrada**:
+    * ini: ID de ciudad de origen.
+    * fin: ID de ciudad de destino.
+    * grafo: grafo mixto con ciudades y conexiones.
+* **Salida**: rutas invertidas.
+
+Ej:
+
+`> (buscaCaminos2 51 72 grafo)`<br/>
+`'((51 52 23 22 21 12 11 31 13 14 72)`<br/>
+`  (51 52 23 22 21 12 11 31 32 72)`<br/>
+`  (51 52 23 22 21 12 11 41 71 32 72)`<br/>
+`  (51 52 23 22 21 12 11 41 71 32 31 13 14 72)`<br/>
+`  (51 52 23 61 21 12 11 31 13 14 72)`<br/>
+`  (51 52 23 61 21 12 11 31 32 72)`<br/>
+`  (51 52 23 61 21 12 11 41 71 32 72)`<br/>
+`  (51 52 23 61 21 12 11 41 71 32 31 13 14 72))`<br/>
+
+* **Restricciones**:
+    * ini y fin deben ser los identificadores de las ciudades de origen y destino deseados respectivamente.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
