@@ -98,8 +98,7 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
 Ej: 
 
-`> (agregarCiudad 31 grafo)`
-
+`> (agregarCiudad 31 grafo)`<br/>
 `'((31 ())`
 
 * **Restricciones**:
@@ -107,6 +106,8 @@ Ej:
     * Deben siempre indicarse un valor numérico para el id de la ciudad.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
     * El grafo debe ser compuesto por listas de listas.
+
+---
 
 2) **agregarCamino**
 * **Propósito**: Agrega una conexión de un nodo existente en el grafo mixto a otro.
@@ -119,8 +120,7 @@ Ej:
 
 Ej: 
 
-`> (agregarCamino 31 32 8 grafo)`
-
+`> (agregarCamino 31 32 8 grafo)`<br/>
 `'((31 (32 8)))`
 
 * **Restricciones**:
@@ -129,6 +129,8 @@ Ej:
     * Siempre debe proveerse a la función todos los parámetros de entrada.
     * El grafo debe ser compuesto por listas de listas.
 
+---
+
 3) **modificarConexionesCiudad**
 * **Propósito**: Agrega un nodo a la lista de conexiones de una ciudad.
 * **Parámetros de entrada**: 
@@ -136,8 +138,7 @@ Ej:
     * lista: lista de vecinos.
 * **Salida**: lista de rutas acompañados de su peso total por ruta. Ej: 
 
-`> (modiciarConexionesCiudad (32 10) Vecinos31)`
-
+`> (modiciarConexionesCiudad (32 10) Vecinos31)`<br/>
 `'(((31 (32 10)))`
 
 Donde: Dicha lista de vecinos se compone de nodos de la forma: ((ruta) #peso total).
@@ -146,6 +147,8 @@ Donde: Dicha lista de vecinos se compone de nodos de la forma: ((ruta) #peso tot
     * id debe ser consecuente con el tipo de nodos id que componen la lista.
     * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse nodos vacíos.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 4) **solucion?**
 * **Propósito**: Indica si una ruta sin peso ha llegado al fin deseado.
@@ -156,12 +159,14 @@ Donde: Dicha lista de vecinos se compone de nodos de la forma: ((ruta) #peso tot
 
 Ej: 
 
-`> (solucion 32 '(32 23 12 31))`
-#t
+`> (solucion 32 '(32 23 12 31))`<br/>
+`#t`
 
 * **Restricciones**:
     * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 5) **solucion2?**
 * **Propósito**: Indica si una ruta sin peso ha llegado al fin deseado.
@@ -172,12 +177,14 @@ Ej:
 
 Ej: 
 
-`> (solucion 32 '((32 8) (23 2) (12 10) (31 2)))`
-#t
+`> (solucion 32 '((32 8) (23 2) (12 10) (31 2)))`<br/>
+`#t`
 
 * **Restricciones**:
     * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 6) **vecinos**
 * **Propósito**: Indica los vecinos de un nodo.
@@ -188,13 +195,15 @@ Ej:
 
 Ej: 
 
-`> (vecinos 32 '((32 ((23 12) (31 19))))`
-((23 12) (31 19))
+`> (vecinos 32 '((32 ((23 12) (31 19))))`<br/>
+`((23 12) (31 19))`
 
 * **Restricciones**:
     * El grafo no puede ser nulo.
     * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 7) **miembro?**
 * **Propósito**: Indica si un nodo es parte de una ruta.
@@ -205,13 +214,15 @@ Ej:
 
 Ej:
 
-`> (miembro? '(23 12) '((23 12) (31 19)))`
-#t
+`> (miembro? '(23 12) '((23 12) (31 19)))`<br/>
+`#t`
 
 * **Restricciones**:
     * La lista no debe ser nulo.
     * El elemento a verificar debe ser del mismo tipo que los elementos que componen la lista.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 8) **miembro2?**
 * **Propósito**: Me indica si un nodo es parte de una ruta con peso, SIN considerar el peso.
@@ -222,13 +233,15 @@ Ej:
 
 Ej:
 
-`> (miembro '(23 10) '((23 12) (31 19)))`
-#t
+`> (miembro2? '(23 10) '((23 12) (31 19)))`<br/>
+`#t`
 
 * **Restricciones**:
     * La lista no debe ser nulo.
     * El elemento a verificar debe ser del mismo tipo que los elementos que componen la lista.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 9) **extender2**
 * **Propósito**: extiende una ruta hacia los nodos vecinos del grafo de prueba sin mostrar el peso de cada movimiento desde el inicio.
@@ -239,12 +252,14 @@ Ej:
 
 Ej:
 
-`> (extender2 '(i) gg)`
-'((b i) (a i))
+`> (extender2 '(i) gg)`<br/>
+`'((b i) (a i))`
 
 * **Restricciones**:
     * La ruta no debe ser nula.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 10) **extender3**
 * **Propósito**: Extiende una ruta hacia los nodos vecinos sin mostrar el peso de cada movimiento desde el inicio.
@@ -255,12 +270,14 @@ Ej:
 
 Ej:
 
-`> (extender3 '(51) grafo)`
-'((52 51))
+`> (extender3 '(51) grafo)`<br/>
+`'((52 51))`
 
 * **Restricciones**:
     * La ruta no debe ser nula.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 11) **extender4**
 * **Propósito**: Extiende una ruta hacia los nodos vecinos mostrando el peso de cada movimiento desde el inicio.
@@ -271,12 +288,14 @@ Ej:
 
 Ej:
 
-`> (extender4 '((51 0)) grafo)`
-'(((52 9) (51 0)))
+`> (extender4 '((51 0)) grafo)`<br/>
+`'(((52 9) (51 0)))`
 
 * **Restricciones**:
     * La ruta no debe ser nula.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 12) **reverseTotal**
 * **Propósito**: Revierte los elementos de un conjunto de rutas.
@@ -287,8 +306,8 @@ Ej:
 
 Ej:
 
-`> (reverseTotal '() '((51 12 21) (32 34 23)))`
-'((23 34 32) (21 12 51))
+`> (reverseTotal '() '((51 12 21) (32 34 23)))`<br/>
+`'((23 34 32) (21 12 51))`
 
 * **Restricciones**:
     * La rutaAux debe ser nula como parámetro de entrada.
