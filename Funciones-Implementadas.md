@@ -87,6 +87,110 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
 3. Por medio de la función _**buscaCaminoCortoAux2**_ utilizo las salidas de _**menorLista**_ y _**buscaCaminos3**_ previamente discutidas para generar una lista definitiva compuesta la ruta más corta y su peso total respectivo: ((ruta) #peso total de ruta).
 
+## Funciones auxiliares
 
+1) **agregarCiudad**
+* **Propósito**: Agrega una ciudad (ID) al grafo mixto.
+* **Parámetros de entrada**: 
+    * id: identificador de ciudad 
+    * grafo: grafo mixto al que agregar ciudad
+* **Salida**: grafo mixto con ciudad agregada.
 
-Descripción para las demás funciones (Propósito, entradas/salidas, restricciones).
+Ej: 
+
+`> (agregarCiudad 31 grafo)`
+
+`'((31 ())`
+
+* **Restricciones**:
+    * El ID de la ciudad no repetirse con alguno de los presentes en el grafo mixto.
+    * Deben siempre indicarse un valor numérico para el id de la ciudad.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+    * El grafo debe ser compuesto por listas de listas.
+
+2) **agregarCamino**
+* **Propósito**: Agrega una conexión de un nodo existente en el grafo mixto a otro.
+* **Parámetros de entrada**: 
+    * ini: identificador de ciudad de origen existente en grafo.
+    * fin: identificador de ciudad de destino existente en grafo.
+    * peso: distancia entre ciudad de inicio a ciudad final.
+    * grafo: grafo mixto que contiene a ambos puntos seleccionados.
+* **Salida**: grafo mixto con camino agregado. 
+
+Ej: 
+
+`> (agregarCamino 31 32 8 grafo)`
+
+`'((31 (32 8)))`
+
+* **Restricciones**:
+    * Los elementos ini y fin deben ser elementos del grafo mixto.
+    * Deben siempre indicarse un valor numérico para los elementos ini, fin y peso.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+    * El grafo debe ser compuesto por listas de listas.
+
+3) **modificarConexionesCiudad**
+* **Propósito**: Agrega un nodo a la lista de conexiones de una ciudad.
+* **Parámetros de entrada**: 
+    * id: nodo compuesto por #IDciudad y peso.
+    * lista: lista de vecinos.
+* **Salida**: lista de rutas acompañados de su peso total por ruta. Ej: 
+
+`> (modiciarConexionesCiudad (32 10) Vecinos31)`
+
+`'(((31 (32 10)))`
+
+Donde: Dicha lista de vecinos se compone de nodos de la forma: ((ruta) #peso total).
+
+* **Restricciones**:
+    * id debe ser consecuente con el tipo de nodos id que componen la lista.
+    * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse nodos vacíos.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+4) **solucion?**
+* **Propósito**: Indica si una ruta sin peso ha llegado al fin deseado.
+* **Parámetros de entrada**: 
+    * fin: id de la ciudad de destino.
+    * ruta: ruta - lista de IDs de ciudades.
+* **Salida**: boolean, donde true (#t) comprueba que la ruta finaliza con el elemento fin, y (#f) que la ruta termina con cualquier otro elemento.
+
+Ej: 
+
+`> (solucion 32 '(32 23 12 31))`
+#t
+
+* **Restricciones**:
+    * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+5) **solucion2?**
+* **Propósito**: Indica si una ruta sin peso ha llegado al fin deseado.
+* **Parámetros de entrada**: 
+    * fin: id de la ciudad de destino.
+    * ruta: ruta - lista de IDs de ciudades.
+* **Salida**: boolean, donde true (#t) comprueba que la ruta finaliza con el elemento fin, y (#f) que la ruta termina con cualquier otro elemento.
+
+Ej: 
+
+`> (solucion 32 '((32 8) (23 2) (12 10) (31 2)))`
+#t
+
+* **Restricciones**:
+    * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+6) **vecinos**
+* **Propósito**: Indica los vecinos de un nodo.
+* **Parámetros de entrada**:
+    * ele: id de la ciudad de destino.
+    * grafo: ruta - lista de IDs de ciudades.
+* **Salida**: boolean, donde true (#t) comprueba que la ruta finaliza con el elemento fin, y (#f) que la ruta termina con cualquier otro elemento.
+
+Ej: 
+
+`> (solucion 32 '(32 23 12 31))`
+#t
+
+* **Restricciones**:
+    * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
