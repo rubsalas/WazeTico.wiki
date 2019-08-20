@@ -19,18 +19,14 @@ De manera que el un nodo tiene un identificador, así como un conjunto de nodos 
 ---
 
 Esta es la estructura utilizada tanto para el manejo lógico como la interfaz gráfica. Para la dirección de un camino se toma al primer elemento del nodo, como la ciudad de partida y las ciudades en su lista de ciudades conexas como las ciudades de partida. De manera que otra manera de interpretar el grafo descrito previamente sería:
-<p align="center">
-  <b>Some Links:</b><br>
-  <b>( (Ciudad1 -> Ciudad2 (#peso) )<br/>
-  <b>  (Ciudad2 -> Ciudad1 (#peso) y Ciudad3 (#peso)<br/>
-  <b>  .<br/>
-  <b>  .<br/>
-  <b>  .<br/>
-  <b>  (Ciudad3 -> Ciudad1 (#peso) ) )<br/>
- 
-</p>
----
 
+---
+( (Ciudad1 -> Ciudad2 (#peso) )<br/>
+(Ciudad2 -> Ciudad1 (#peso) y Ciudad3 (#peso)<br/>
+.<br/>
+.<br/>
+.<br/>
+(Ciudad3 -> Ciudad1 (#peso) ) )<br/>
 
 ---
 
