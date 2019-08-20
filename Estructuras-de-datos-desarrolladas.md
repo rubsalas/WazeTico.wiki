@@ -27,6 +27,7 @@ Esta es la estructura utilizada tanto para el manejo lógico como la interfaz gr
 .<br/>
 .<br/>
  (Ciudad3 -> Ciudad1 (#peso) ) )<br/>
+
 ---
 
 Al ser un grafo mixto, se muestran relaciones dirigidas (de la ciudad3 a ciudad1 por ejemplo) y las relaciones bidireccionales o no dirigidas se representan con dos ciudades con relaciones dirigidas entre ellos (como entre ciudad1 y ciudad2).
