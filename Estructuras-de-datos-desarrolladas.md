@@ -36,9 +36,29 @@ Al ser un grafo mixto, se muestran relaciones dirigidas (de la ciudad3 a ciudad1
 
 Para gestionar las rutas se utilizaron dos versiones de listas de listas, ambas resultaron útiles para distintos propósitos de la progra, por lo que se muestran las ventajas de cada una y los propósitos dentro de la progra.
 
->Con peso
+>###Con peso:
 
+La ruta con peso tiene como unidad básica una sublista compuesta por un ID de una ciudad y el peso desde un nodo padre (el nodo anterior) o 0 en caso de ser el punto de inicio.
 
+( ((#IDCiudad #0) (#IDCiudad #peso) (#IDCiudad #peso)) ;ruta1
+  ((#IDCiudad #0) (#IDCiudad #peso)) ;ruta2
+  ((#IDCiudad #0) (#IDCiudad #peso))) ;ruta3
+
+Esta presenta las siguientes ventajas:
+- Provee información del desplazamiento en una ruta. Su dirección y el peso.
+- Permite almacenar n cantidad de rutas, al ser una estructura dinamica.
+
+Debido a esto, esta función se utilizó para algoritmos/funciones como las de distanciaTotalRuta, distanciasTotalesRutas, caminoMasCorto, y otras funciones que aprovechan la facilidad que esta estructura da para determinar distancias de las rutas.
+
+>###Sin peso:
+
+Esta estructura es visual y lógicamente más simple, similar a la estructura anterior, con la diferencia que no tiene los pesos. Por lo que presenta la ventaja que permite recorrer las rutas con menos operaciones fundamentales.
+
+( (#IDCiudad #IDCiudad #IDCiudad) ;ruta1
+  (#IDCiudad #IDCiudad)  ;ruta2
+  (#IDCiudad #IDCiudad) ) ;ruta3
+
+Esta estructura, es la que optamos por utilizar en funciones de la interfaz gráfica para el despliegue o gestión de las rutas.
 
 ## Prototipos:
 
@@ -57,11 +77,4 @@ Así, se podrían indicar relaciones direccionales y bidireccionales de manera s
 - Debe recorrer toda la lista siempre para saber los vecinos de un nodo.
 - Búsqueda más 'lenta' pues no almacena elementos en un orden en específico.
 
-
-
-
-
-- lista de rutas sin peso
-- rutas
-
-Prototipos de las estructuras.
+Es por esto, que se desistió de esta versión de grafo.
