@@ -188,9 +188,108 @@ Ej:
 
 Ej: 
 
-`> (solucion 32 '(32 23 12 31))`
+`> (vecinos 32 '((32 ((23 12) (31 19))))`
+((23 12) (31 19))
+
+* **Restricciones**:
+    * El grafo no puede ser nulo.
+    * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+7) **miembro?**
+* **Propósito**: Indica si un nodo es parte de una ruta.
+* **Parámetros de entrada**:
+    * ele: id de la ciudad de destino.
+    * lista: lista con ids de las ciudades que componen la ruta.
+* **Salida**: boolean, donde true (#t) comprueba que el elemento es parte de la lista.
+
+Ej:
+
+`> (miembro? '(23 12) '((23 12) (31 19)))`
 #t
 
 * **Restricciones**:
-    * Deben siempre indicarse un valor numérico para los elementos del id, no deben ingresarse rutas vacías.
+    * La lista no debe ser nulo.
+    * El elemento a verificar debe ser del mismo tipo que los elementos que componen la lista.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+8) **miembro2?**
+* **Propósito**: Me indica si un nodo es parte de una ruta con peso, SIN considerar el peso.
+* **Parámetros de entrada**:
+    * ele: id de la ciudad de destino.
+    * lista: lista con ids de las ciudades que componen la ruta.
+* **Salida**: boolean, donde true (#t) comprueba que el elemento es parte de la lista.
+
+Ej:
+
+`> (miembro '(23 10) '((23 12) (31 19)))`
+#t
+
+* **Restricciones**:
+    * La lista no debe ser nulo.
+    * El elemento a verificar debe ser del mismo tipo que los elementos que componen la lista.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+9) **extender2**
+* **Propósito**: extiende una ruta hacia los nodos vecinos del grafo de prueba sin mostrar el peso de cada movimiento desde el inicio.
+* **Parámetros de entrada**:
+    * ruta: ruta de ids de ciudades.
+    * grafo: grafo mixto compuesto por las ciudades y sus conexiones.
+* **Salida**: ruta(s) extendida hacia los nodos vecinos o bien una lista vacia en caso que la ruta no se pueda extender.
+
+Ej:
+
+`> (extender2 '(i) gg)`
+'((b i) (a i))
+
+* **Restricciones**:
+    * La ruta no debe ser nula.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+10) **extender3**
+* **Propósito**: Extiende una ruta hacia los nodos vecinos sin mostrar el peso de cada movimiento desde el inicio.
+* **Parámetros de entrada**:
+    * ruta: ruta de ids de ciudades.
+    * grafo: grafo mixto compuesto por las ciudades y sus conexiones.
+* **Salida**: ruta(s) extendida hacia los nodos vecinos o bien una lista vacia en caso que la ruta no se pueda extender.
+
+Ej:
+
+`> (extender3 '(51) grafo)`
+'((52 51))
+
+* **Restricciones**:
+    * La ruta no debe ser nula.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+11) **extender4**
+* **Propósito**: Extiende una ruta hacia los nodos vecinos mostrando el peso de cada movimiento desde el inicio.
+* **Parámetros de entrada**:
+    * ruta: ruta de ids de ciudades.
+    * grafo: grafo mixto compuesto por las ciudades y sus conexiones.
+* **Salida**: ruta(s) extendida hacia los nodos vecinos o bien una lista vacia en caso que la ruta no se pueda extender.
+
+Ej:
+
+`> (extender4 '((51 0)) grafo)`
+'(((52 9) (51 0)))
+
+* **Restricciones**:
+    * La ruta no debe ser nula.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+12) **reverseTotal**
+* **Propósito**: Revierte los elementos de un conjunto de rutas.
+* **Parámetros de entrada**:
+    * rutaAux: lista en el que se guardara las rutas invertidas.
+    * ruta: rutas a invertir.
+* **Salida**: rutas invertidas.
+
+Ej:
+
+`> (reverseTotal '() '((51 12 21) (32 34 23)))`
+'((23 34 32) (21 12 51))
+
+* **Restricciones**:
+    * La rutaAux debe ser nula como parámetro de entrada.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
