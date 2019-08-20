@@ -316,12 +316,12 @@ Ej:
 ---
 
 13) **buscaCaminosP**
-* **Propósito**: buscar todas las rutas de un punto a otro para el grafo de prueba gg.
+* **Propósito**: busca todas las rutas de un punto a otro para el grafo de prueba gg.
 * **Parámetros de entrada**:
     * ini: ID de ciudad de origen.
     * fin: ID de ciudad de destino.
     * grafo: grafo mixto con ciudades y conexiones.
-* **Salida**: rutas invertidas.
+* **Salida**: lista de listas con rutas de un punto a otro.
 
 Ej:
 
@@ -335,12 +335,12 @@ Ej:
 ---
 
 14) **buscaCaminos2**
-* **Propósito**: Retorna las rutas de un punto a otro sin peso.
+* **Propósito**: Busca las rutas de un punto a otro sin peso.
 * **Parámetros de entrada**:
     * ini: ID de ciudad de origen.
     * fin: ID de ciudad de destino.
     * grafo: grafo mixto con ciudades y conexiones.
-* **Salida**: rutas invertidas.
+* **Salida**: lista de listas con rutas de un punto a otro.
 
 Ej:
 
@@ -359,3 +359,56 @@ Ej:
     * Siempre debe proveerse a la función todos los parámetros de entrada.
 
 ---
+
+15) **buscaCaminos3**
+* **Propósito**: Busca las rutas de un punto a otro con su peso de traslado.
+* **Parámetros de entrada**:
+    * ini: ID de ciudad de origen.
+    * fin: ID de ciudad de destino.
+    * grafo: grafo mixto con ciudades y conexiones.
+* **Salida**: lista de listas con rutas de un punto a otro con su peso de traslado.
+
+Ej:
+
+`> (buscaCaminos3 51 11 grafo)`<br/>
+`'(((51 0) (52 9) (23 8) (22 8) (21 5) (12 3) (11 2))`<br/>
+`((51 0) (52 9) (23 8) (61 9) (21 4) (12 3) (11 2)))`<br/>
+
+* **Restricciones**:
+    * ini y fin deben ser los identificadores de las ciudades de origen y destino deseados respectivamente.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
+
+16) **distanciaTotalRuta**
+* **Propósito**: Retorna peso/distancia total de una ruta.
+* **Parámetros de entrada**:
+    * num: variable que suma el total de las distancias individuales.
+    * ruta: lista con ids de conexiones y sus respectivos pesos.
+* **Salida**: numero - distancia total de una ruta.
+
+Ej:
+
+`> (distanciaTotalRuta 0 '((72 0) (32 4) (31 2) (13 1) (14 3)))`<br/>
+`10`<br/>
+
+* **Restricciones**:
+    * num siempre debe ser cero, pues es el valor a partir del cual suma los pesos individuales de las conexiones.
+    * ruta DEBE incluir pesos individuales por nodo.
+
+---
+
+17) **distanciasTotalesRutas**
+* **Propósito**: Retorna peso/distancia total de una ruta.
+* **Parámetros de entrada**:
+    * ruta: lista con ids de conexiones de cada ruta y sus respectivos pesos.
+* **Salida**: lista con distancia total por ruta.
+
+Ej:
+
+`> (distanciasTotalesRutas '(((72 0) (32 4) (31 2) (13 1) (14 3)) ((72 0) (14 6)) ((72 0) (62 10) (14 7))))`<br/>
+`'(10 6 17)`<br/>
+
+* **Restricciones**:
+    * rutas DEBE incluir pesos individuales por nodo.
+    * rutas no puede ser un elemento vacío.
