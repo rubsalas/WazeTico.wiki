@@ -2,7 +2,7 @@
 
 - grafomixto
 
-* Versión final.
+###  Versión final.
 
 Se implementó un grafo mixto (compuesto por enlaces dirigidos y mutuamente dirigidos -también conocidos como "no dirigidos") a base de listas de listas para simular la siguiente estructura:
 
