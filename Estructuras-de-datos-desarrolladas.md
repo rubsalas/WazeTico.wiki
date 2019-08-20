@@ -89,4 +89,5 @@ Así, se podrían indicar relaciones direccionales y bidireccionales de manera s
 - Búsqueda más 'lenta' pues no almacena elementos en un orden en específico.
 
 Es por esto, que se desistió de esta versión de grafo.
+
 ---
