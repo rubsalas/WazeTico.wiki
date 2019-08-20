@@ -36,7 +36,7 @@ Al ser un grafo mixto, se muestran relaciones dirigidas (de la ciudad3 a ciudad1
 
 Para gestionar las rutas se utilizaron dos versiones de listas de listas, ambas resultaron útiles para distintos propósitos de la progra, por lo que se muestran las ventajas de cada una y los propósitos dentro de la progra.
 
->###Con peso:
+> ###Con peso:
 
 La ruta con peso tiene como unidad básica una sublista compuesta por un ID de una ciudad y el peso desde un nodo padre (el nodo anterior) o 0 en caso de ser el punto de inicio.
 
@@ -50,7 +50,7 @@ Esta presenta las siguientes ventajas:
 
 Debido a esto, esta función se utilizó para algoritmos/funciones como las de distanciaTotalRuta, distanciasTotalesRutas, caminoMasCorto, y otras funciones que aprovechan la facilidad que esta estructura da para determinar distancias de las rutas.
 
->###Sin peso:
+> ###Sin peso:
 
 Esta estructura es visual y lógicamente más simple, similar a la estructura anterior, con la diferencia que no tiene los pesos. Por lo que presenta la ventaja que permite recorrer las rutas con menos operaciones fundamentales.
 
@@ -61,6 +61,8 @@ Esta estructura es visual y lógicamente más simple, similar a la estructura an
 Esta estructura, es la que optamos por utilizar en funciones de la interfaz gráfica para el despliegue o gestión de las rutas.
 
 ## Prototipos:
+
+### Grafo mixto
 
 Para modelar el escenario de las ciudades conexas entre sí, inicialmente se pensó en representarlo mediante una lista de listas, que almacenara las diferentes relaciones entre todos los grafos.
 
