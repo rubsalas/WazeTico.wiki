@@ -89,7 +89,7 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
 ## Funciones auxiliares
 
-1) **agregarCiudad**
+1) ###agregarCiudad
 * **Propósito**: Agrega una ciudad (ID) al grafo mixto.
 * **Parámetros de entrada**: 
     * id: identificador de ciudad 
