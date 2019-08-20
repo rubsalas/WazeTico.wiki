@@ -34,7 +34,7 @@ Al ser un grafo mixto, se muestran relaciones dirigidas (de la ciudad3 a ciudad1
 
 ### Lista de rutas 
 
-Para gestionar las rutas se utilizaron dos versiones de listas de listas, ambas resultaron útiles para distintos propósitos de la progra, por lo que se muestran las ventajas de cada una y los propósitos dentro de la progra.
+Para gestionar las rutas se utilizaron dos versiones de listas de listas, ambas resultaron útiles para distintos propósitos de la tarea programada, por lo que se muestran las ventajas de cada una y los propósitos dentro del proyecto.
 
 > Con peso:
 
