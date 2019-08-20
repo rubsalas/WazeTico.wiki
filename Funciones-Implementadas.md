@@ -89,7 +89,7 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
 ## Funciones auxiliares
 
-1) ###agregarCiudad
+1) **agregarCiudad**
 * **Propósito**: Agrega una ciudad (ID) al grafo mixto.
 * **Parámetros de entrada**: 
     * id: identificador de ciudad 
@@ -399,7 +399,7 @@ Ej:
 ---
 
 17) **distanciasTotalesRutas**
-* **Propósito**: Retorna peso/distancia total de una ruta.
+* **Propósito**: Retorna peso/distancia total de un conjunto de rutas.
 * **Parámetros de entrada**:
     * ruta: lista con ids de conexiones de cada ruta y sus respectivos pesos.
 * **Salida**: lista con distancia total por ruta.
@@ -412,3 +412,88 @@ Ej:
 * **Restricciones**:
     * rutas DEBE incluir pesos individuales por nodo.
     * rutas no puede ser un elemento vacío.
+
+---
+
+18) **menorLista**
+* **Propósito**: determina la posicion en una lista de rutas, donde se encuentra el elemento que representa (la ruta) con distancia más corta.
+* **Parámetros de entrada**:
+    * lista: lista con distancias totales de rutas.
+* **Salida**: posicion (numero, de 0 indicando posición inicial, hasta n-1, con 'n' como el numero de elementos en la lista).
+
+Ej:
+
+`> (menorLista '(10 6 17))`<br/>
+`1`<br/>
+
+* **Restricciones**:
+    * lista debe incluir pesos totales por ruta.
+    * lista no puede ser un elemento vacío.
+
+---
+
+19) **buscaCaminoCorto**
+* **Propósito**: retorna la ruta (lista con ids de ciudades) más corta entre dos puntos seleccionados en un grafo mixto, junto con el peso total de dicha ruta.
+* **Parámetros de entrada**:
+    * ini: id de ciudad que representa el origen de la ruta.
+    * fin: id de ciudad de destino.
+    * grafo: grafo mixto que contiene id ciudadesy sus conexiones entre sí.
+* **Salida**: lista con ids de ciudades indicando la ruta más corta por la que puede pasar, junto con el peso total de la ruta.
+
+Ej:
+
+`> (buscaCaminoCorto 51 72 grafo)`<br/>
+`'((51 52 23 22 21 12 11 31 32 72) 43)`<br/>
+
+* **Restricciones**:
+    * ini y fin deben ser del tipo de indicador presente también en el grafo para las ciudades.
+    * grafo no puede ser un elemento vacío.
+    * todos los parámetros deben ser ingresados.
+
+---
+
+20) **buscaCaminos**
+* **Propósito**: retorna las rutas entre dos puntos seleccionados en un grafo mixto, junto con el peso total de cada ruta contiguo a esta.
+* **Parámetros de entrada**:
+    * ini: id de ciudad que representa el origen de la ruta.
+    * fin: id de ciudad de destino.
+    * grafo: grafo mixto que contiene id ciudadesy sus conexiones entre sí.
+* **Salida**: lista rutas por las que se puede llegar desde ini a fin, junto con el peso total de cada ruta.
+
+Ej:
+
+`> (buscaCaminoCorto 51 72 grafo)`<br/>
+`'(((51 52 23 61 21 12 11 31 32 72) 43)`<br/>
+`  ((51 52 23 22 21 12 11 31 32 72) 43)`<br/>
+`  ((51 52 23 61 21 12 11 31 13 14 72) 47)`<br/>
+`  ((51 52 23 22 21 12 11 31 13 14 72) 47)`<br/>
+`  ((51 52 23 61 21 12 11 41 71 32 72) 54)`<br/>
+`  ((51 52 23 22 21 12 11 41 71 32 72) 54)`<br/>
+`  ((51 52 23 61 21 12 11 41 71 32 31 13 14 72) 62)`<br/>
+`  ((51 52 23 22 21 12 11 41 71 32 31 13 14 72) 62))`<br/>
+
+* **Restricciones**:
+    * ini y fin deben ser del tipo de indicador presente también en el grafo para las ciudades.
+    * grafo no puede ser un elemento vacío.
+    * todos los parámetros deben ser ingresados.
+
+---
+
+21) **insertarElementoOrdenado**
+* **Propósito**: insertar de manera creciente ids de rutas (con peso) en una lista, de acuerdo al id de la ciudad y no el peso.
+* **Parámetros de entrada**:
+    * ele: elemento a ingresar.
+    * lista: lista de elementos (generalmente rutas).
+* **Salida**: lista con elementos ordenados.
+
+Ej:
+
+`>(insertarElementoOrdenado '(41 10) (cadar grafo))`<br/>
+`'((52 9) (41 10))`<br/>
+
+* **Restricciones**:
+    * ele debe ser una sublista compuesta por el id de una ciudad y el peso respectivo desde su nodo padre.
+    * lista debe estar compuesta por dichas sublistas.
+    * todos los parámetros deben ser ingresados.
+
+---
