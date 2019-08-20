@@ -497,3 +497,25 @@ Ej:
     * todos los parámetros deben ser ingresados.
 
 ---
+
+22)  **ordenarRutas**
+* **Propósito**: tomar un conjunto de rutas acompañadas por sus pesos (generadas por buscaCaminos) y ordenarlas de manera creciente, según el peso total.
+* **Parámetros de entrada**:
+    * rutas: rutas sin peso acompañadas del peso total por ruta.
+    * rutasOrdenadas: lista en la que se van a ir insertando rutas ordenadas por peso.
+* **Salida**: lista con rutas ordenadas por peso de ruta.
+
+Ej:
+
+`>(ordenarRutas '(((51 52 23 22 21 12 11 31 13 14 72) 47)((51 52 23 61 21 12 11 41 71 32 72) 54)((51 52 23 22 21 12 11 41 71 32 72) 10)((51 52 23 61 21 12 11 41 71 32 31 13 14 72) 12)((51 52 23 22 21 12 11 41 71 32 31 13 14 72) 62)) '())`<br/>
+`'(((51 52 23 22 21 12 11 41 71 32 72) 10)`<br/>
+`  ((51 52 23 61 21 12 11 41 71 32 31 13 14 72) 12)`<br/>
+`  ((51 52 23 22 21 12 11 31 13 14 72) 47)`<br/>
+`  ((51 52 23 61 21 12 11 41 71 32 72) 54)`<br/>
+`  ((51 52 23 22 21 12 11 41 71 32 31 13 14 72) 62))`<br/>
+
+* **Restricciones**:
+    * rutasOrdenadas debe ser una lista vacía, pues es la variable en la que se insertaran los elementos de parámetro rutas de manera ordenada por pesos de ruta.
+    * todos los parámetros deben ser ingresados.
+
+---
