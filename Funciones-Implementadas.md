@@ -37,11 +37,9 @@ Donde: Dicha lista se compone de nodos de la forma: ((ruta) #peso total)
 
    1.3. Es el ultimo elemento de esta primer ruta del conjunto de rutas provisionales igual a 'fin'?
  
-       1.3.1. Si es así -> recorra la función elimiando esta ruta provisional <br/>
-y agréguela a la lista definitiva de rutas que llegan al final (total).
+       1.3.1. Si es así -> recorra la función elimiando esta ruta provisional y agréguela a la lista definitiva de rutas que llegan al final (total).
  
-       1.3.2. Tome la última ruta de las rutas provisionales y extiéndala (si ya los nodos no <br/>
-tienen nodos adyacentes, entonces la función _**extender3**_ retorna una lista vacía).
+       1.3.2. Tome la última ruta de las rutas provisionales y extiéndala (si ya los nodos no tienen nodos adyacentes, entonces la función _**extender3**_ retorna una lista vacía).
 
 2. Una vez obtenidas todas las rutas que llegan desde el nodo inicial al nodo final en el grafo mixto, ejecuto la función _**distanciasTotalesRutas**_ y recursivamente voy sumando las distancias de nodo padre a nodo hijo hasta que llego al nodo final, para tener el total de distancia de la ruta, y de esta manera para cada ruta.
 
@@ -300,6 +298,22 @@ Ej:
 ---
 
 12) **reverseTotal**
+* **Propósito**: Revierte los elementos de un conjunto de rutas.
+* **Parámetros de entrada**:
+    * rutaAux: lista en el que se guardara las rutas invertidas.
+    * ruta: rutas a invertir.
+* **Salida**: rutas invertidas.
+
+Ej:
+
+`> (reverseTotal '() '((51 12 21) (32 34 23)))`<br/>
+`'((23 34 32) (21 12 51))`
+
+* **Restricciones**:
+    * La rutaAux debe ser nula como parámetro de entrada.
+    * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+13) **buscaCaminos**
 * **Propósito**: Revierte los elementos de un conjunto de rutas.
 * **Parámetros de entrada**:
     * rutaAux: lista en el que se guardara las rutas invertidas.
