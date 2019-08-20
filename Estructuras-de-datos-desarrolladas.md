@@ -36,7 +36,7 @@ Al ser un grafo mixto, se muestran relaciones dirigidas (de la ciudad3 a ciudad1
 
 Para gestionar las rutas se utilizaron dos versiones de listas de listas, ambas resultaron útiles para distintos propósitos de la progra, por lo que se muestran las ventajas de cada una y los propósitos dentro de la progra.
 
-> ###Con peso:
+> Con peso:
 
 La ruta con peso tiene como unidad básica una sublista compuesta por un ID de una ciudad y el peso desde un nodo padre (el nodo anterior) o 0 en caso de ser el punto de inicio.
 
@@ -53,7 +53,7 @@ Esta presenta las siguientes ventajas:
 
 Debido a esto, esta función se utilizó para algoritmos/funciones como las de distanciaTotalRuta, distanciasTotalesRutas, caminoMasCorto, y otras funciones que aprovechan la facilidad que esta estructura da para determinar distancias de las rutas.
 
-> ###Sin peso:
+> Sin peso:
 
 Esta estructura es visual y lógicamente más simple, similar a la estructura anterior, con la diferencia que no tiene los pesos. Por lo que presenta la ventaja que permite recorrer las rutas con menos operaciones fundamentales.
 
@@ -74,6 +74,7 @@ Para modelar el escenario de las ciudades conexas entre sí, inicialmente se pen
 
 De manera que el pseudocódigo sería:
 
+---
 ( ( #CiudadOrigen1 #CiudadDestino2 #Peso)<br/> 
  ( #CiudadOrigen2 #CiudadDestino1 #Peso)<br/>
 .<br/>
@@ -81,8 +82,11 @@ De manera que el pseudocódigo sería:
 .<br/>
  ( #CiudadOrigen3 #CiudadDestino1 #Peso) )<br/>
 
+---
+
 Así, se podrían indicar relaciones direccionales y bidireccionales de manera similar que en la versión final del grafo. Sin embargo, en términos de eficiencia, para buscar un nodo en específico, necesito ir recorriendo la lista elemento por elemento para obtener el valor deseado, lo cual genera algunas desventajas:
 - Debe recorrer toda la lista siempre para saber los vecinos de un nodo.
 - Búsqueda más 'lenta' pues no almacena elementos en un orden en específico.
 
 Es por esto, que se desistió de esta versión de grafo.
+---
