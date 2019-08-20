@@ -313,6 +313,8 @@ Ej:
     * La rutaAux debe ser nula como parámetro de entrada.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
 
+---
+
 13) **buscaCaminosP**
 * **Propósito**: buscar todas las rutas de un punto a otro para el grafo de prueba gg.
 * **Parámetros de entrada**:
@@ -329,6 +331,8 @@ Ej:
 * **Restricciones**:
     * ini y fin deben ser los identificadores de las ciudades de origen y destino deseados respectivamente.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
 
 14) **buscaCaminos2**
 * **Propósito**: Retorna las rutas de un punto a otro sin peso.
@@ -353,3 +357,5 @@ Ej:
 * **Restricciones**:
     * ini y fin deben ser los identificadores de las ciudades de origen y destino deseados respectivamente.
     * Siempre debe proveerse a la función todos los parámetros de entrada.
+
+---
