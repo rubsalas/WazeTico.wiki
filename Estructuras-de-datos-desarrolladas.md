@@ -40,9 +40,12 @@ Para gestionar las rutas se utilizaron dos versiones de listas de listas, ambas 
 
 La ruta con peso tiene como unidad básica una sublista compuesta por un ID de una ciudad y el peso desde un nodo padre (el nodo anterior) o 0 en caso de ser el punto de inicio.
 
-( ((#IDCiudad #0) (#IDCiudad #peso) (#IDCiudad #peso)) ;ruta1
-  ((#IDCiudad #0) (#IDCiudad #peso)) ;ruta2
-  ((#IDCiudad #0) (#IDCiudad #peso))) ;ruta3
+---
+( ((#IDCiudad #0) (#IDCiudad #peso) (#IDCiudad #peso)) ;ruta1<br/>
+  ((#IDCiudad #0) (#IDCiudad #peso)) ;ruta2<br/>
+  ((#IDCiudad #0) (#IDCiudad #peso))) ;ruta3<br/>
+
+---
 
 Esta presenta las siguientes ventajas:
 - Provee información del desplazamiento en una ruta. Su dirección y el peso.
@@ -54,9 +57,12 @@ Debido a esto, esta función se utilizó para algoritmos/funciones como las de d
 
 Esta estructura es visual y lógicamente más simple, similar a la estructura anterior, con la diferencia que no tiene los pesos. Por lo que presenta la ventaja que permite recorrer las rutas con menos operaciones fundamentales.
 
-( (#IDCiudad #IDCiudad #IDCiudad) ;ruta1
-  (#IDCiudad #IDCiudad)  ;ruta2
-  (#IDCiudad #IDCiudad) ) ;ruta3
+---
+( (#IDCiudad #IDCiudad #IDCiudad) ;ruta1<br/>
+  (#IDCiudad #IDCiudad)  ;ruta2<br/>
+  (#IDCiudad #IDCiudad) ) ;ruta3<br/>
+
+---
 
 Esta estructura, es la que optamos por utilizar en funciones de la interfaz gráfica para el despliegue o gestión de las rutas.
 
