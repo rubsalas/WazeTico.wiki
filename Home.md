@@ -9,6 +9,6 @@ Lenguajes y Compiladores (CE 3104). Segundo Semestre 2019
 
 ***
 **Desarrolladores**: 
-> * Rubén Salas
+> * Rubén Salas Ramírez
 > * Fabián Crawford Barquero
 ***
