@@ -60,6 +60,7 @@ Domingo 18
 - Un poco de documentación interna para las funciones creadas.
 
 
+
 # Rubén
 
 Jueves 08/08/19
@@ -86,25 +87,25 @@ Martes 13/08/19
 Jueves 15/08/19
 - Definición de text-fields para destinos.
 - Guardado en variables y verificación del imput.
-- Uso de archivo aparte con lógica de manejo de gráfos.
-- Se da la busqueda de las rutas a través de la interfaz.
+- Uso de archivo aparte con lógica de manejo de grafos.
+- Se da la búsqueda de las rutas a través de la interfaz.
 - Corrección de ventana inicial.
 - Se generan mensajes de error.
 - Ingreso de información de rutas seleccionadas en text-field.
-- Busquedas diferenciadas, se llaman a procesos diferentes si son todas las rutas o solo la más corta.
+- Búsquedas diferenciadas, se llaman a procesos diferentes si son todas las rutas o solo la más corta.
 - Se muestra la ruta más corta gráficamente.
 - Se muestran las demás rutas al presionar un botón que las represente.
 
 Viernes 16/08/19
 - Se añaden botones al costado para poder observar cada ruta por separado.
-- Se muestra siempre al inicio, luego de la busqueda, el camino más corto.
+- Se muestra siempre al inicio, luego de la búsqueda, el camino más corto.
 - Se agrega el peso de cada camino gráficamente.
 - Se agrega el número de cada nodo en sí mismo.
 - Corrección de tamaño y posición de los nodos en canvas.
 - Se añade funcionalidad al botón "Nuevos Destinos".
 - Eliminación de los botones creados al buscar nuevamente.
 - Reconfiguración de text-fields al buscar nuevamente.
-- Se deshabilita la busqueda hasta presionar para buscar nuevamente.
+- Se deshabilita la búsqueda hasta presionar para buscar nuevamente.
 - Cambios en labels de botones.
 
 Domingo 18/08/19
@@ -120,7 +121,7 @@ Domingo 18/08/19
 Lunes 19/08/19
 - Guardado de grafo cada vez que se añade una ciudad o camino, se queda en archivo de interfaz.
 - Se guardan las posiciones indicadas en una lista separada.
-- Se crea un grid para saber donde posicionar el nodo por el usuario en mapa.
+- Se crea un grid para saber dónde posicionar el nodo por el usuario en mapa.
 - Agregado de ciudades queda funcional, solo faltan verificar condiciones.
 - Agregado de caminos queda funcional, solo faltan verificar condiciones.
 - Se grafican los nodos luego de agregarse.
@@ -130,7 +131,7 @@ Lunes 19/08/19
 - Inicio de verificación de errores en tiempo de ejecución.
 
 Martes 20/08/19
--Habilitación y deshabilitación de botones o procesos que no han cumplido ciertos requisitos par evitar un malfuncionamiento.
+- Habilitación y deshabilitación de botones o procesos que no han cumplido ciertos requisitos par evitar un mal funcionamiento.
 - Correcciones en gráfico de rutas y nodos.
 - Se verifica que no existan inconsistencias en cuanto a repetir ciudades y caminos entre ellas.
 - Se eliminan las flechas luego de haber sido graficadas y haber cambiado el camino a ser de dos vías.
@@ -139,9 +140,11 @@ Martes 20/08/19
 - Se genera una lista de distancias para que estos puedan ser graficados.
 - Se generan casos específicos para la graficación, ya que en ciertos casos las distancias no pueden graficarse adecuadamente.
 
-Miercoles 21/08/19
--
+Miércoles 21/08/19
+- Inicio de construcción del Manual del Usuario. Se utilizan ejemplos para formar el formato de este.
+- Se analizan las partes necesarias que el Manual debería de llevar y se subdivide el programa para esto.
+- Se analizan los problemas encontrados y conocidos que se generaron en la construcción de la interfaz.
+- Se pasa la bitácora a digital en GitHub. 
 
 Jueves 22/08/19 (Día de Entrega)
 -
-
