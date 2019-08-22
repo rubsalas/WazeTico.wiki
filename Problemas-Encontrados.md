@@ -1,7 +1,7 @@
-## Lógica:
+# Lógica:
 
-# Problema: Explicación detallada.
+## Problema: Explicación detallada.
 
-## Interfaz
+# Interfaz
 
-### Problema: Explicación detallada.
+## Problema: Explicación detallada.
