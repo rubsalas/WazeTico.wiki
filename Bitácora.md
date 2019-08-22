@@ -1,3 +1,5 @@
+# Fabián
+
 Jueves 8/08/2019
 Reunión para definir historias de usuario y plan de iteraciones. Definimos el grafo mixto a implementar tanto para lógica como para interfáz.
 
@@ -56,3 +58,56 @@ Domingo 18
 12 am - 2:00 am:
 - Creé función agregarCamino
 - Un poco de documentación interna para las funciones creadas.
+
+
+# Rubén
+
+Jueves 08/08/19
+- Planeamiento
+  - Historias de Usuario
+  - Features
+  - Repartición de Tareas
+  - Plan de Iteraciones
+
+Lunes 12/08/19
+- Se inició con el GUI
+- Investigación sobre racket/gui
+- Creación de la ventana inicial.
+- Se establece el layout y los widgets necesarios (por ahora).
+- Se empiezan a mostrar los nodos.
+- Lectura del grafo para mostrar las aristas al inicio de la aplicación.
+
+Martes 13/08/19
+- Cambio de layout de botones, se agregan radio buttons y el botón de "New Path".
+- Se inician a mostrar mensajes e instrucciones en text-box.
+- Se crea la ventana inicial con sus respectivos botones.
+- Se pueden observar flechas indicando la dirección de los caminos de una sola dirección.
+
+Jueves 15/08/19
+- Definición de text-fields para destinos.
+- Guardado en variables y verificación del imput.
+- Uso de archivo aparte con lógica de manejo de gráfos.
+- Se da la busqueda de las rutas a través de la interfaz.
+- Corrección de ventana inicial.
+- Se generan mensajes de error.
+- Ingreso de información de rutas seleccionadas en text-field.
+- Busquedas diferenciadas, se llaman a procesos diferentes si son todas las rutas o solo la más cortas.
+
+Viernes 16/08/19
+-
+
+Domingo 18/08/19
+-
+
+Lunes 19/08/19
+-
+
+Martes 20/08/19
+-
+
+Miercoles 21/08/19
+-
+
+Jueves 22/08/19 (Día de Entrega)
+-
+
