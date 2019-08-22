@@ -91,10 +91,21 @@ Jueves 15/08/19
 - Corrección de ventana inicial.
 - Se generan mensajes de error.
 - Ingreso de información de rutas seleccionadas en text-field.
-- Busquedas diferenciadas, se llaman a procesos diferentes si son todas las rutas o solo la más cortas.
+- Busquedas diferenciadas, se llaman a procesos diferentes si son todas las rutas o solo la más corta.
+- Se muestra la ruta más corta gráficamente.
+- Se muestran las demás rutas al presionar un botón que las represente.
 
 Viernes 16/08/19
--
+- Se añaden botones al costado para poder observar cada ruta por separado.
+- Se muestra siempre al inicio, luego de la busqueda, el camino más corto.
+- Se agrega el peso de cada camino gráficamente.
+- Se agrega el número de cada nodo en sí mismo.
+- Corrección de tamaño y posición de los nodos en canvas.
+- Se añade funcionalidad al botón "Nuevos Destinos".
+- Eliminación de los botones creados al buscar nuevamente.
+- Reconfiguración de text-fields al buscar nuevamente.
+- Se deshabilita la busqueda hasta presionar para buscar nuevamente.
+- Cambios en labels de botones.
 
 Domingo 18/08/19
 -
