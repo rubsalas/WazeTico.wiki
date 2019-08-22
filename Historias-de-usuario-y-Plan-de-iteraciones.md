@@ -7,5 +7,7 @@
 * Yo como usuario quiero ver siempre la ruta más corta una vez que provea el punto de partida y el destino.
 * Yo como usuario quiero ver la distancia que recorrería al optar irme por alguna de las otras rutas calculadas por el sistema.
 
+## Plan de iteraciones (actividades)
+
 ![planIteraciones](https://github.com/rubsalas/WazeTico/blob/master/planIteraciones.png)
 
