@@ -1,7 +1,7 @@
 ## Lógica:
 
-- 123
+- Problema: Explicación detallada.
 
 ## Interfaz
 
-- 123
+- Problema: Explicación detallada.
