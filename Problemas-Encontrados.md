@@ -1,4 +1,4 @@
-# Lógica:
+# Lógica
 
 ### Problema: 
 - Descripción detallada.
