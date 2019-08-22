@@ -1,9 +1,16 @@
 # Lógica:
 
+
 ### Problema: 
 - Descripción detallada.
 
+
 # Interfaz
 
-### Problema:
+
+### Representación Gráfica de las Ciudades:
+- Descripción detallada.
+
+
+### Representación Gráfica de las Ciudades:
 - Descripción detallada.
