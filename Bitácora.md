@@ -130,7 +130,14 @@ Lunes 19/08/19
 - Inicio de verificación de errores en tiempo de ejecución.
 
 Martes 20/08/19
--
+-Habilitación y deshabilitación de botones o procesos que no han cumplido ciertos requisitos par evitar un malfuncionamiento.
+- Correcciones en gráfico de rutas y nodos.
+- Se verifica que no existan inconsistencias en cuanto a repetir ciudades y caminos entre ellas.
+- Se eliminan las flechas luego de haber sido graficadas y haber cambiado el camino a ser de dos vías.
+- Se aclaran dudas con el profe acerca de documentación e implementación de interfaz.
+- Se generan casos específicos para la graficación de las flechas que muestran la dirección de los caminos.
+- Se genera una lista de distancias para que estos puedan ser graficados.
+- Se generan casos específicos para la graficación, ya que en ciertos casos las distancias no pueden graficarse adecuadamente.
 
 Miercoles 21/08/19
 -
