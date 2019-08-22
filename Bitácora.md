@@ -108,7 +108,14 @@ Viernes 16/08/19
 - Cambios en labels de botones.
 
 Domingo 18/08/19
--
+- Cambio en layout de botones.
+- Se añaden funciones de verificación para agregar una nueva ciudad.
+- Se genera una conexión con el grafoDinámico en archivo de lógica.
+- Se crea una nueva ventana pequeña para el agregado de un nuevo camino.
+- Se generan las verificaciones para el correcto funcionamiento del agregado.
+- Se conecta con el archivo de lógica para modificar grafoDinámico.
+- Se brindan instrucciones y errores en text-box para que el usuario verifique los agregados.
+- Se elimina gráficamente el grafo inicial por cambio de representación del proyecto (Error de interpretación).
 
 Lunes 19/08/19
 -
