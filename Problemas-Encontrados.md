@@ -60,13 +60,19 @@
 ### Graficación de Flechas y Distancias
 - Descripción detallada: Al graficar los caminos en el mapa (canvas), una flecha con un numero a la par de esta simbolizan la dirección y distancia del camino entre las dos ciudades selecionadas. Al graficarlas, como se debío hacer dinámico el armado del grafo, se definió una función general para graficar las flechas a una cierta distancia del centro de la ciudad. El tamaño de la flecha no fue un problema, lo que complicó su graficación fue que dependiendo de la posición de la ciudades de donde salía y llegaba, por ser una función muy general, no se tomaron todas las precauciones del caso. Las flechas empezaban a graficarse muy cerca de la ruta o sobre ella y la dirección no era apreciable. Las distancias tenían un algoritmo de graficación muy similar a las flechas, solo que se corrían ciertos pixeles más para que se notara su diferencia, Aún con esto, ocurría el mismo problema de las flechas.
 - Intentos de solución sin éxito.
-  --
+  --Se intentó definir una posición a una distancia especifica del camino graficado tanto para posicionar las 
+    flechas como para el numero de la distancia pero para ciertos casos se continuaba graficando encima del camino
 - Soluciones encontradas con su solución detallada.
-  --
+  --Después de estudiar las combinaciones de posiciones de las ciudades en el mapa, se entendió que habrían 
+    cuatro opciones relativamente generales de para que dirección se graficaría el camino. Gracias a estos 
+    cuatro casos se pudo observar a que posición específica del camino no iban a traslaparse las flechas, la 
+    distancia y el camino.
 - Recomendaciones.
-  --
+  --Hacer las funciones de graficacion lo más general posible y solo verificar casos específicos cuando sea 
+    estrictamente necesario.
 - Conclusiones.
-  --
+  --Se pudo llegar a encontrar otra manera de graficar las flechas y la distancia sin que hubiesen complicado 
+    tanto su implementación.
 - Bibliografía consultada para este problemas específico.
   --
 
