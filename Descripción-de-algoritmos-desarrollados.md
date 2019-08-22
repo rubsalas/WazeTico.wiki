@@ -4,7 +4,9 @@ A continuación un diagrama que sirve para ilustrar el funcionamiento del algori
 
 ![buscaCaminos](https://github.com/rubsalas/WazeTico/blob/master/BuscaCaminos.png)
 
-Tal como lo muestra dicha imagen, el programa inicia su ejecución una vez que percibe un input por parte del usuario. El punto de inicio y el punto de destino se almacenan cada uno en una variable (ini y fin respectivamente) y se utiliza una variable 'global' llamada node-map (grafo). Estos se ingresan como parámetros de entrada de la función
+Tal como lo muestra dicha imagen, el programa inicia su ejecución una vez que percibe un input por parte del usuario. El punto de inicio y el punto de destino se almacenan cada uno en una variable (ini y fin respectivamente) y se utiliza una variable 'global' llamada node-map (grafo). Estos se ingresan como parámetros de entrada de la función buscaCaminoCorto.
+
+Esta última función interactúa con junto con otras funciones auxiliares (buscaCaminoCortoAux, buscaCaminoCortoAux2, buscaCamino3, buscaCamino2, entre otras) para retornar la ruta más corta. Para ver qué hace cada función por separado, sírvase revisar la sección "Descripción de las funciones implementadas".
 
 ## Algoritmo de búsqueda de ruta más corta
 
