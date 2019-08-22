@@ -118,7 +118,16 @@ Domingo 18/08/19
 - Se elimina gráficamente el grafo inicial por cambio de representación del proyecto (Error de interpretación).
 
 Lunes 19/08/19
--
+- Guardado de grafo cada vez que se añade una ciudad o camino, se queda en archivo de interfaz.
+- Se guardan las posiciones indicadas en una lista separada.
+- Se crea un grid para saber donde posicionar el nodo por el usuario en mapa.
+- Agregado de ciudades queda funcional, solo faltan verificar condiciones.
+- Agregado de caminos queda funcional, solo faltan verificar condiciones.
+- Se grafican los nodos luego de agregarse.
+- Se grafican los caminos luego de agregarse.
+- Cambio en nodos gráficamente.
+- Se deshabilitan botones si no se pueden usar (deberían usar) y se crean condiciones para habilitarlos.
+- Inicio de verificación de errores en tiempo de ejecución.
 
 Martes 20/08/19
 -
