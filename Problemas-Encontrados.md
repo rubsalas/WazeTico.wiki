@@ -4,4 +4,4 @@
 
 ## Interfaz
 
-# Problema: Explicación detallada.
+### Problema: Explicación detallada.
