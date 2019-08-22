@@ -13,12 +13,17 @@ Lo anterior para cumplir de manera estricta con los postulados del paradigma fun
 2) Se procedió a utilizar la versión final de grafo y con ella, el algoritmo detallado en el libro _Introducción a la programació con Scheme_, por Guzman (2006) para recorrer el grafo en profundidad primero y buscar rutas. El resultado fue exitoso, sin embargo, estas soluciones contaban con varias funciones restringidas (lambda, let, y las otras previamente detalladas), por lo que se descartó parcialmente.
 
 - Soluciones encontradas con su solución detallada.
-Se consultó la guía The Racket Guide para comprender lo que cada una de las funciones restringidas hace. Los enlaces consultados se encuentran en la sección Bibliografía consultada de esta subsección. Para las funciones apply y map, al ser procesos iterativos, se procedió a reemplazarlas en las funciones que las utilizaban con funciones auxiliares recursivas. Las funciones let, let* dado que no podemos guardar información más que el punto inicial, destino y el grafo mixto, pueden aún así 'recrease' al crear una función auxiliar o secundaria para una función principal y desde esta útlima llamar a la función auxiliar y colocar una lista vacía en esta como un parámetro extra predefinido, que le permita utilizar un parámetro de manera local.
+Se consultó la guía The Racket Guide para comprender lo que cada una de las funciones restringidas hace. Los enlaces consultados se encuentran en la sección Bibliografía consultada de esta subsección. Para las funciones apply y map, al ser procesos iterativos, se procedió a reemplazarlas en las funciones que las utilizaban con funciones auxiliares recursivas. Las funciones let, let* dado que no podemos guardar información más que el punto inicial, destino y el grafo mixto, pueden aún así 'recrease' al crear una función auxiliar o secundaria para una función principal y desde esta útlima llamar a la función auxiliar y colocar una lista vacía en esta como un parámetro extra predefinido, que le permita utilizar un parámetro de manera local. Esto finalmente me permitió replantear o rediseñar el algoritmo con base en mis requerimientos.
 
-- Recomendaciones:
+- Recomendaciones: Es sugerido tener a mano un libro de consulta para facilitar la comprensión de diferentes conceptos que pueden permitirle replantear a futuro problemas y ajustarlos a las condiciones permitidas.
 
-- Conclusiones.
-- Bibliografía consultada para este problemas específico.
+- Conclusiones: 
+> La correcta escogencia de una estructura de datos a futuro es vital, pues influyó en la facilidad y recursos con que pudimos encontrar la solución que permitiera recorrer el grafo de manera relativamente eficiente.
+> Fue posible representar un grafo mediante un conjunto de listas de listas.
+> La correcta comprensión del problema es de suma importancia a la hora de programar, para saber hacia dónde se debe dirigr el los proceses iterativos de construcción de la aplicación.
+
+- Bibliografía consultada: 
+> Guzman, J. E. (2006). Introducción a la programació con Scheme. Cartago: Editorial Tecnológica de Costa Rica.
 
 
 # Interfaz
