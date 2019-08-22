@@ -77,11 +77,16 @@
   --
 
 ### Graficación de Todas las Rutas
-- Descripción detallada.
+- Descripción detallada: Al inicio se había planeado que al buscar las rutas, siempre saliera la ruta más corta al inicio y si se deseaban observar las demás rutas todas saldrían en el mapa al mismo tiempo. A la hora de probar esta idea se observó que no iba a funcionar. Las rutas no saldrían completas, por lo tanto no se apreciarían de la mejor manera cuando se quieren comparar y verificar sus resultados de distancia total.
 - Intentos de solución sin éxito.
-  --
+  --Graficar todos las rutas de una vez cuando el usuario lo indique.
+  --Creación de una ventana aparte para seleccionar cual ruta se desea observar.
 - Soluciones encontradas con su solución detallada.
-  --
+  --Finalmente, se decidió crear dos opciones de busqueda para resolver este problema. La primera opción es solo 
+    graficar solo la ruta más corta, por lo tanto solo esta se puede ver en el grafo. La otra, sería graficar 
+    todas las rutas. En esta, se grafica inicialmente la más corta pero al lado derecho de la pantalla se 
+    crearán tantos botones como rutas encontradas en el grafo. Así cada botón mostrará una ruta diferente, 
+    podíendo ver todas las rutas posibles por separado y mucho más ordenado.
 - Recomendaciones.
   --
 - Conclusiones.
