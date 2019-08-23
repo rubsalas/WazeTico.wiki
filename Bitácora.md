@@ -175,4 +175,9 @@ Miércoles 21/08/19
 - Se pasa la bitácora a digital en GitHub. 
 
 Jueves 22/08/19 (Día de Entrega)
--
+- Se terminan de afinar detalles de implementación de interfaz.
+- Se corrigen aspectos de verificaciones y errores.
+- Se genera el diseño de la pantalla principal.
+- Se trabaja en la documentación técnica.
+- Se comienza con el manual de usuario.
+- Se hace el último commit en GitHub.
