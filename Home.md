@@ -5,7 +5,7 @@ Instituto Tecnológico de Costa Rica. Área de Ingeniería en Computadores
 Lenguajes y Compiladores (CE 3104). Segundo Semestre 2019
 
 ***
-![home](https://github.com/rubsalas/WazeTico/blob/master/WazeTico.png)
+![home](https://github.com/rubsalas/WazeTico/blob/master/inicio.jpg)
 
 ***
 **Desarrolladores**: 
