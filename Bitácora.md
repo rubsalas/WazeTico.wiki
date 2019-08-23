@@ -1,3 +1,21 @@
+# Trabajo en conjunto
+
+martes 13/08/2019: 7: 30 pm -> [REUNIÓN DE PLANIFICACIÓN]
+* Definimos historias de usuario
+* Plan de iteraciones y responsables de tareas
+
+Jueves 15/08/2019: 3 pm - 8 pm: [REUNIÓN GRUPAL] - Nos reunimos a programar, logros:
+* salida de función buscaCaminos para que se facilitara la graficación.
+* importación de módulos (provide/require) para unir interfáz con lógica.
+* funciones insertarElementoOrdenado y ordenarRutas para que las rutas generadas por buscaCaminos, se mostraran en orden creciente según el peso total de cada ruta.
+
+Sábado 17/08/2019
+
+7:45 pm - 8:30 pm: [REUNIÓN CON EL PROFESOR]
+- Aclaramos dudas respecto a documentación y la progra.
+Sobre la progra:
+- El grafo debe construirse por el usuario (grafo dinámico)
+
 # Fabián
 
 Jueves 8/08/2019
@@ -17,7 +35,6 @@ Lunes 12/08/2019:
 Martes 13/08/2019:
 REUNIÓN - DISCORD: 10 pm - 11 pm:
 Dimos reporte de primer iteración, reajustamos planes para lograr la segunda iteración y cumplir con lo que hizo falta de la primera.
-
 
 Jueves 15/08/2019:
 10 am - 11 am - Ajuste salida de la función buscaCaminoCorto para que se facilitara la graficación.
@@ -54,12 +71,23 @@ Sobre la documentación:
 - Creé función agregarCiudad
 - Reajusté funciones vecinos y extender para que reconocieran la posibilidad de correr en ciudades sin vecinos.
 
-Domingo 18
+Domingo 18/08/2019
 12 am - 2:00 am:
 - Creé función agregarCamino
 - Un poco de documentación interna para las funciones creadas.
 
+Lunes 19/08/2019: 7:00 pm ->
+* Modificaciones a funciones agregarCiudad y caminos
+* Documentación externa (funciones implementadas)
 
+Martes 20/08/2019: 9:00 pm ->
+* Profe anuncia que se extiende el tiempo. Fui feliz.
+
+Miércoles 21/08/2019: 8:00 pm -> 3:00 AM Jueves 22/08/2019
+* Documentación externa: Estructuras de datos implementadas, plan de iteraciones, documentaciǿn interna.
+
+Jueves 22/08/2019
+* 6:00 -> terminar de unir cosas junto con Rubén mientras pongo este proyecto y mi semestre en riesgo por ir usando mi compu en el bus.
 
 # Rubén
 
