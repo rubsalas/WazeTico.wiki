@@ -1,20 +1,24 @@
 # Trabajo en conjunto
 
-martes 13/08/2019: 7: 30 pm -> [REUNIÓN DE PLANIFICACIÓN]
+domingo 08/09/2019: 7: 30 pm -> [REUNIÓN DE PLANIFICACIÓN]
 * Definimos historias de usuario
 * Plan de iteraciones y responsables de tareas
 
-Jueves 15/08/2019: 3 pm - 8 pm: [REUNIÓN GRUPAL] - Nos reunimos a programar, logros:
-* salida de función buscaCaminos para que se facilitara la graficación.
-* importación de módulos (provide/require) para unir interfáz con lógica.
-* funciones insertarElementoOrdenado y ordenarRutas para que las rutas generadas por buscaCaminos, se mostraran en orden creciente según el peso total de cada ruta.
+Jueves 12/09/2019: 8 pm - 11 pm: [REUNIÓN GRUPAL - Rubén y Fabián] - Nos reunimos a programar, verificar logros:
+* Se avanzó con el desarrollo del servidor. Servidor y cliente en C, lograron conectarse.
 
-Sábado 17/08/2019
+Viernes 13/09/2019 5 - 7 pm: [REUNIÓN GRUPAL - Rubén y Nayib]
+* Se definió los distintos formatos para el envío de los JSON, así como algunos aspectos importantes a la hora de aplicaciój
 
-7:45 pm - 8:30 pm: [REUNIÓN CON EL PROFESOR]
-- Aclaramos dudas respecto a documentación y la progra.
-Sobre la progra:
-- El grafo debe construirse por el usuario (grafo dinámico)
+Martes 17/09/2019 8:45 pm - 5:30 ap del sábado: [Consulta Profe y reunión de programación]
+- Aclaramos dudas respecto a la progra. 
+- Servidor logra conectarse y enviar mensajes interpretados por el cliente.
+- Interfaz amigable con el jugador.
+- Diseñamos flujos de ejecución del juego
+
+Jueves 19/09/2019 8:45 pm - 5:30 ap del viernes: [Reunión de programación]
+- Unión del servidor / cliente 
+- Documentación externa.
 
 # Fabián
 
